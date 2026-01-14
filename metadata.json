@@ -1,0 +1,5 @@
+{
+  "name": "IENSECAN - Semana de Desarrollo Institucional",
+  "description": "Una aplicación web interactiva para gestionar y visualizar la programación de la semana de desarrollo institucional de la I.E. Nuestra Señora de la Candelaria, con simulación en tiempo real y asistente IA.",
+  "requestFramePermissions": []
+}
